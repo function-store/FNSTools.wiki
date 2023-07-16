@@ -1,5 +1,3 @@
-<IMAGE>
-
 The toolbar installs automatically when the component is dropped onto a project or at startup of the project. Below is the description of the tools from left to right found in the toolbar.
 
 ## tools_ui
