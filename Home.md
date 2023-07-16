@@ -28,3 +28,5 @@ While this tool is here for all the community to enjoy, I've spent countless hou
 - There might be errors shown initially but upon right clicking on the component and clicking `Clear (Children) Script Errors` they should be gone
 
 ---
+
+# See the sidebar for further description of tools
