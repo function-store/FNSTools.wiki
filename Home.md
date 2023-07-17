@@ -29,4 +29,12 @@ While this tool is here for all the community to enjoy, I've spent countless hou
 
 ---
 
-***See the sidebar for further description of tools >>>***
+## Table of Contents
+
+---
+
+## Acknowledgements
+
+AlphaMoonbase.berlin with `Olib Browser`, `op_store`, `midiMapper`, `oscMapper` and lots of best practices I've learned from his components.
+Yea Chen for the ever useful TD_SearchPalette.
+Acrylicode and kim0slice for the early feedback and testing.
