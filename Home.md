@@ -29,4 +29,5 @@ While this tool is here for all the community to enjoy, I've spent countless hou
 
 ---
 
-# See the sidebar for further description of tools >>>
+***See the sidebar for further description of tools >>>***
+---
