@@ -13,7 +13,7 @@ One main improvement area can be found at the bookmark toolbar. Upon installing 
 
 Everything is documented here, so be sure to refer to this document and in general to my [TD Tips & Tricks & Hacks]() blog post. If something is still not clear write an issue here on github or use the **Troubleshoot** channel on my [Discord](https://discord.gg/b4CaCP3g3K).
 
-Most of the tools are made by [Function Store](https://linktr.ee/function.str), with notable contributions from [AlphaMoonbase.berlin](https://alphamoonbase.de/) and [Yea Chen](https://www.instagram.com/yeataro).  
+Most of the tools are made by [Function Store](https://linktr.ee/function.str), with notable contributions from [AlphaMoonbase.berlin](https://alphamoonbase.de/), [Yea Chen](https://www.instagram.com/yeataro) and [Greg Hermanovic](https://derivative.ca).  
 
 While these tools are here for all the community to enjoy, I've spent countless hours on developing them so [Patreon](https://patreon.com/function_store) follows are appreciated!
 
