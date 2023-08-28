@@ -25,9 +25,9 @@ While these tools are here for all the community to enjoy, I've spent countless 
 3. Open a new project file
 4. Drag and drop the downloaded `.tox` to the root (`/`) level of your network
 5. Drag and drop the `.tox` to an existing project file's root level
-6. (Optinal) Save the project file and set it as default startup file in `Preferences->General->Startup File Mode/Custom Startup File`
+6. (Strongly Suggested) Save the project file and set it as default startup file in `Preferences->General->Startup File Mode/Custom Startup File` so that it is used in every project from then on!
  
-> **Note:** There might be errors shown initially but upon right clicking on the component and clicking `Clear (Children) Script Errors` they should be gone
+> **Note:** There might be errors shown initially but upon right clicking on the component and clicking `Clear (Children) Script Errors` they should be gone.
 
 ## Syncing/Externalizing
 
