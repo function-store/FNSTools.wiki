@@ -127,7 +127,7 @@ There is a `FNS_TDDefault_2023.toe` project file for you to quickly test the too
     - [CustomPar Tools](https://github.com/function-store/FunctionStore_tools/wiki/02.-FNS_Toolbar#-custompar-tools) ![](https://github.com/function-store/FunctionStore_tools/blob/main/icons/CustomParTools.png)
 
 - [Miscellaneous](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous)
-    - [Greg's OP Create IO Filter Mod](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#gregs-op-create-io-filter-mod)
+    - [OpMenu/OP Create Dialog Mods](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#opmenu-mod)
     - [ParentHierarchy](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#parenthierarchy)
     - [Hotkeys](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#hotkeys)
     - [TD_SearchPalette](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#td_searchpalette)
@@ -152,6 +152,8 @@ Huge thanks to the contributors:
 - [Yea Chen](https://www.instagram.com/yeataro) for the ever useful TD_SearchPalette.
 
 - [Greg Hermanovic](https://derivative.ca) for the IO filters for the OP Create dialog, and **TouchDesigner**.
+
+- [Dotsimulate](https://www.patreon.com/dotsimulate) for OP Create Dialog OpType Acronyms mod
 
 - [Acrylicode](https://acrylicode.com/) and [kim0slice](https://www.instagram.com/kim0slice) for the early feedback and testing.
 
