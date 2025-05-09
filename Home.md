@@ -3,7 +3,7 @@
 *by Daniel Molnar ([Function Store](https://functionstore.xyz)). 
 **Watch the InSession [stream](https://www.youtube.com/watch?v=hnpC5uh-GTs) with the TouchDesigner team covering the tools in depth!***
 
-[![Download FNS_tools TOE](https://img.shields.io/badge/Download_FNS_tools.toe_%E2%86%93-blank?style=for-the-badge)](https://github.com/function-store/FunctionStore_tools/releases/latest/download/FNS_TDDefault_2023.toe) [![Download FNS_tools TOX](https://img.shields.io/badge/Download_FNS_tools.TOX_%E2%86%93-blank?style=for-the-badge)](https://github.com/function-store/FunctionStore_tools/releases/latest/download/FunctionStore_tools_2023.tox)
+[![Download TOE](https://img.shields.io/badge/Download_.toe_%E2%86%93-blank?style=for-the-badge)](https://github.com/function-store/FunctionStore_tools/releases/latest/download/FNS_TDDefault_2023.toe) [![Download TOX](https://img.shields.io/badge/Download_.TOX_%E2%86%93-blank?style=for-the-badge)](https://github.com/function-store/FunctionStore_tools/releases/latest/download/FunctionStore_tools_2023.tox)
 [![Total Downloads](https://img.shields.io/github/downloads/function-store/FunctionStore_tools/total?style=for-the-badge&label=Total%20Downloads)](https://github.com/function-store/FunctionStore_tools/releases/latest/download/FunctionStore_tools_2023.tox)
 
 ---
@@ -14,13 +14,13 @@ For example, with these tools you will be able to place operators with your pref
 
 The design principle of these tools is to be seamlessly integrated with the user experience of TD, meaning the learning curve and adaptability of these tools should be easy for any level of TD users.
 
-One main improvement area can be found at the bookmark toolbar. Upon installing additional icons will appear in the UI, giving you easy access to some of the main functions. However there are tools that work in the background and are accessible with simple shortcuts. 
+One main improvement area can be found at the [bookmark toolbar]([url](https://github.com/function-store/FunctionStore_tools/wiki/02.-FNS_Toolbar)), the [nav/pathbar]([url](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#navbar-mods)) and the [op create dialog]([url](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#opmenu-mods)). However there are tools that work in the background and are accessible with simple shortcuts. 
 
 Everything is documented here, so be sure to refer to the [Wiki](https://github.com/function-store/FunctionStore_tools/wiki) and in general to my [TD Tips & Tricks & Hacks]() (TBA) blog post. 
 
 Please help by reporting any [issues](https://github.com/function-store/FunctionStore_tools/issues) here on GitHub or use the **Troubleshoot** channel on my [Discord](https://discord.gg/b4CaCP3g3K).
 
-A lot of the tools are made by [Function Store](https://functionstore.xyz), with notable contributions from [AlphaMoonbase.berlin](https://alphamoonbase.de/), [Yea Chen](https://www.instagram.com/yeataro) and [Greg Hermanovic](https://derivative.ca), please support them <3
+A lot of the tools are made by [Function Store](https://functionstore.xyz), with notable contributions from [AlphaMoonbase.berlin](https://alphamoonbase.de/), [DotSimulate](https://www.patreon.com/c/dotsimulate), [Alex Guevara](https://alex-guevara.com) [Yea Chen](https://www.instagram.com/yeataro) and [Greg Hermanovic](https://derivative.ca), please support them <3
 
 While these tools are here for all the community to enjoy, [Patreon](https://patreon.com/function_store) follows are appreciated!
 
@@ -73,13 +73,18 @@ Should you want further customization, it is possible at the component level of 
 
 ### Active tab
 
-In this tab you can choose to disable some of the components, that you might find annoying or unwanted. I only added the ones I personally might want turned off occasionally. I also crammed in `ParPromoter Ref/Bind` which is explained here: [CustomPar Tools](https://github.com/function-store/FunctionStore_tools/wiki/02.-FNS_Toolbar#custompar-tools)
+In this tab you can choose to disable some of the components, that you might find annoying or unwanted. Some other setting are also crammed in there.
 
 ### Syncing
 
 Turn On or Off Syncing/Externalizing for individual modules **(On by default)**. See [Syncing/Externalizing](https://github.com/function-store/FunctionStore_tools#syncingexternalizing) for more info.
 
 See [TD2023 Migration guide](https://github.com/function-store/FunctionStore_tools/wiki/01.-OpTemplates#td2023-migration) for OpTemplates.
+
+### UI
+
+By pulsing `Open Toolbar Definition` you can customize the toolbar settings: enable/disable icons and change their orders. This is saved externally to sync with other project files. Note that this does not disable backend functionalities!
+In this tab you can also set the default state of UI related mods such as windows title and timeline state, and UI color.
 
 ## Repo Structure
 
@@ -141,10 +146,19 @@ There is a `FNS_TDDefault_2023.toe` project file for you to quickly test the too
     - [SwitchOPs](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#switchops)
     - [OpToClipboard](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#optoclipboard)
     - [OpenExt](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#openext)
+    - [QuickCollapse](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#quickcollapse)  
+    - [Clipboard Image Paste](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#clipboard-image-paste)  
+    - [QuickMarks](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#quickmarks)  
+    - [CustomParCustomize](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#customparcustomize)  
+    - [BorderlessTD](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#borderlesstd)  
+    - [ColorUI](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#colorui)  
+    - [ResetMIDIPls](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#resetmidipls)
+    - [HotkeyManager](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#hotkeymanager)
+    - [QuickParCustom](https://github.com/function-store/FunctionStore_tools/wiki/03.-Miscellaneous#quickparcustom)
+
 - [QuickExt](https://github.com/function-store/FunctionStore_tools/wiki/04.-QuickExt)
     - [CustomParHelper](https://github.com/function-store/FunctionStore_tools/wiki/04.-QuickExt#customparhelper)
     - [NoNode](https://github.com/function-store/FunctionStore_tools/wiki/04.-QuickExt#nonode)
-
 
 ---
 
@@ -158,9 +172,16 @@ Huge thanks to the contributors:
 
 - [Greg Hermanovic](https://derivative.ca) for the IO filters for the OP Create dialog, and **TouchDesigner**.
 
-- [Dotsimulate](https://www.patreon.com/dotsimulate) for OP Create Dialog OpType Acronyms mod
+- [Dotsimulate](https://www.patreon.com/dotsimulate) for Clipboard Image Paste, and OP Create Dialog OpType Acronyms mod
+ 
+- [Alex Guevara](https://alex-guevara.com) for QuickMarks
 
 - [Acrylicode](https://acrylicode.com/) and [kim0slice](https://www.instagram.com/kim0slice) for the early feedback and testing.
+
+## Notable Mentions
+Here are some links of mostly free tools/resources:
+- [Olib](https://td-olib.org/) by Wieland Hilker (Alphamoonbase.berlin): the de-facto free TD .tox marketplace
+- [TD-Launcher](https://github.com/EnviralDesign/TD-Launcher/) by Lucas Morgan: if you're using multiple TD version installs this is a must have
 
 # License
 
